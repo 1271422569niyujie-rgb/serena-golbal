@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T21:34:35.728Z",
+  "updatedAt": "2026-12-04T11:04:42.309Z",
   "entries": [
     {
       "date": "2026-11-04",
@@ -27,11 +27,11 @@
     },
     {
       "date": "2026-12-04",
-      "domain": "世界 / 科技",
-      "cognition": "大事先看传导，别先被情绪带走。",
-      "dedupeKey": "macro_global>大事先看传导别先被情绪带走",
-      "theme": "macro_global",
-      "conclusion": "大事先看传导，别先被情绪带走。"
+      "domain": "金融 / 职业",
+      "cognition": "真正影响你的，是政策落地后的连锁反应。",
+      "dedupeKey": "domestic_policy>真正影响你的是政策落地后的连锁反应",
+      "theme": "domestic_policy",
+      "conclusion": "真正影响你的，是政策落地后的连锁反应。"
     }
   ]
 }
