@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T03:32:32.342Z",
+  "updatedAt": "2026-12-08T07:44:38.615Z",
   "entries": [
     {
       "date": "2026-11-13",
@@ -40,6 +40,14 @@
       "dedupeKey": "county_local>熟悉的环境也会悄悄限制你的判断",
       "theme": "county_local",
       "conclusion": "熟悉的环境，也会悄悄限制你的判断。"
+    },
+    {
+      "date": "2026-12-08",
+      "domain": "世界 / 科技",
+      "cognition": "大事先看传导，别先被情绪带走。",
+      "dedupeKey": "macro_global>大事先看传导别先被情绪带走",
+      "theme": "macro_global",
+      "conclusion": "大事先看传导，别先被情绪带走。"
     }
   ]
 }
