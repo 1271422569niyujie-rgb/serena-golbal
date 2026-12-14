@@ -1,14 +1,6 @@
 {
-  "updatedAt": "2026-12-13T09:40:53.933Z",
+  "updatedAt": "2026-12-14T10:00:36.949Z",
   "entries": [
-    {
-      "date": "2026-11-13",
-      "domain": "个人成长 / 决策",
-      "cognition": "小地方的共识，不等于世界的答案。",
-      "dedupeKey": "county_local>小地方的共识不等于世界的答案",
-      "theme": "county_local",
-      "conclusion": "小地方的共识，不等于世界的答案。"
-    },
     {
       "date": "2026-12-04",
       "domain": "金融 / 职业",
@@ -48,6 +40,14 @@
       "dedupeKey": "macro_global>大事先看传导别先被情绪带走",
       "theme": "macro_global",
       "conclusion": "大事先看传导，别先被情绪带走。"
+    },
+    {
+      "date": "2026-12-14",
+      "domain": "个人成长 / 决策",
+      "cognition": "小地方的共识，不等于世界的答案。",
+      "dedupeKey": "county_local>小地方的共识不等于世界的答案",
+      "theme": "county_local",
+      "conclusion": "小地方的共识，不等于世界的答案。"
     }
   ]
 }
