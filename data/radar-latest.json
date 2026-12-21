@@ -1,55 +1,55 @@
 {
   "version": "3.3",
   "status": "ok",
-  "generatedAt": "2026-12-20T01:02:59.196Z",
-  "effectiveDate": "2026-12-20",
+  "generatedAt": "2026-12-21T01:18:00.098Z",
+  "effectiveDate": "2026-12-21",
   "timezone": "Asia/Shanghai",
   "news": [
     {
-      "id": "domestic_policy-0-5YWz5LqO5Y",
+      "id": "domestic_policy-0-5Lit5Zu95p",
       "categoryId": "domestic_policy",
       "category": "国内政策 / 十五五",
       "priorityHint": "must",
       "domestic": true,
       "localGrounded": true,
-      "title": "关于印发基层卫生健康发展“十五五”规划的通知",
-      "source": "中华人民共和国国家卫生健康委员会",
-      "publishedAt": "2026-12-16T09:00:30.000Z",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcm5Zc05xWi1Qc01UUVdvR1RQWEowbEt5V3JRUlNZbmdjOU5uTzZnX2dJZF9HalB0OWdkb0VOdmZxcFc2TFlEcVNwaV9VeHlfTXVYeDBaZ0l3WW1GQlIzUk9ydU9xYWNFMjNjV1QxMnVSMFZ0QVFBVVE4WW5MNTNJRkZWQW91aU0?oc=5",
-      "snippet": "关于印发基层卫生健康发展“十五五”规划的通知 中华人民共和国国家卫生健康委员会",
-      "feedProvider": "Google News RSS",
-      "candidateId": "domestic_policy-0-5YWz5LqO5Y",
+      "title": "中国明年将实施更加积极有效的财政政策",
+      "source": "联合早报",
+      "publishedAt": "2026-12-20T07:34:00.000Z",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b287e4722d144be9e32d54cf308d8ee&url=https%3a%2f%2fwww.zaobao.com.sg%2fnews%2fchina%2fstory20261220-10181185&c=14035869695879898420&mkt=en-us",
+      "snippet": "中共中央财办分管日常工作的副主任、中央农办主任韩文秀说，中国2027年将实施更加积极有效的财政政策，从量和质两方面更好发力。 综合新华社、央视新闻等报道，第18届中国经济年会星期天（12月20日）在北京举行。 韩文秀在会上说，财政政策要更加积极有效，既要保持必要的财政支出强度，合理安排财政赤字率和债务规模，适当增加财政支出，加强对重点领域的支持；也要提高财政政策效果，把钱花在刀刃上，提高资金使用效 ...",
+      "feedProvider": "Bing News RSS",
+      "candidateId": "domestic_policy-0-5Lit5Zu95p",
       "level": "must",
-      "eventKey": "关于印发基层卫生健康发展十五五规划的通知",
+      "eventKey": "中国明年将实施更加积极有效的财政政策",
       "qualityScore": 76,
-      "whatHappened": "中华人民共和国国家卫生健康委员会在12/16发布了“关于印发基层卫生健康发展“十五五”规划的通知”。基础模式目前只确认标题、来源和发布时间，不补写尚未读取到的正文细节。",
+      "whatHappened": "联合早报在12/20发布了“中国明年将实施更加积极有效的财政政策”。公开摘要还提到：中共中央财办分管日常工作的副主任、中央农办主任韩文秀说，中国2027年将实施更加积极有效的财政政策，从量和质两方面更好发力。 综合新华社、央视新闻等报道，第18届中国经济年会星期天（12月20日）在北京举行。 韩文秀在会上说，财政政策要更加积极有效，既要保持必要的财政支出强度，合理安排财政赤字率和债务规模，适当增加财政支出，加强对重点领域的支持；也要提高财…",
       "whyImportant": "政策真正重要的部分是执行口径，以及它会怎样改变居民、企业和金融机构的选择。",
-      "relation": "它可能通过政策执行、客户预期或银行业务要求传到县域网点。你暂时不用背结论，先看“关于印发基层卫生健康发展“十五五”规划的通知”后续有没有具体实施口径。",
+      "relation": "它可能通过政策执行、客户预期或银行业务要求传到县域网点。你暂时不用背结论，先看“中国明年将实施更加积极有效的财政政策”后续有没有具体实施口径。",
       "actionLevel": "加入观察清单",
-      "actionDetail": "打开“关于印发基层卫生健康发展“十五五”规划的通知”原始来源，先核对正文中的主体、时间和实施范围；本周只记录一条可能影响客户或资产的传导链。"
+      "actionDetail": "打开“中国明年将实施更加积极有效的财政政策”原始来源，先核对正文中的主体、时间和实施范围；本周只记录一条可能影响客户或资产的传导链。"
     },
     {
-      "id": "macro_global-0-6auY55ub5b",
+      "id": "macro_global-0-55u06Z2i5L",
       "categoryId": "macro_global",
       "category": "重大事件 / 宏观政策",
       "priorityHint": "must",
       "domestic": false,
       "localGrounded": false,
-      "title": "高盛展望2027全球股市：看好欧洲和中国市场 美联储政策转向为最大推动力",
-      "source": "财联社",
-      "publishedAt": "2026-12-19T16:27:47.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9OYXpoUW9takk0b3RtUVBMd1E0Z3o0cTRpT0hla3UyZVFYaHB5RDBaS29pVTRjUUFPLWt0RHZJdkZBUEowNHhkMA?oc=5",
-      "snippet": "高盛展望2027全球股市：看好欧洲和中国市场 美联储政策转向为最大推动力 财联社",
+      "title": "直面世界经济增长之困 习近平主席开出中国良方",
+      "source": "人民网",
+      "publishedAt": "2026-12-19T12:44:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1nb0F5dXlSc2QwU1dSd2tWTGVIZ1g1Y2tCOHp4ZkhiWHNRX0xVNWs2dVg1Mktuc3pmQm05bFRyLXlrR1FNUmUtajdqOEV0aDR2OENlR293M3BwUlh2bUxGZjRQV3NPR1dFNVpqNV9SV0k0QQ?oc=5",
+      "snippet": "直面世界经济增长之困 习近平主席开出中国良方 人民网",
       "feedProvider": "Google News RSS",
-      "candidateId": "macro_global-0-6auY55ub5b",
+      "candidateId": "macro_global-0-55u06Z2i5L",
       "level": "must",
-      "eventKey": "高盛展望2027全球股市看好欧洲和中国市场美联储政策转向为最大推动力",
+      "eventKey": "直面世界经济增长之困习近平主席开出中国良方",
       "qualityScore": 76,
-      "whatHappened": "财联社在12/20发布了“高盛展望2027全球股市：看好欧洲和中国市场 美联储政策转向为最大推动力”。基础模式目前只确认标题、来源和发布时间，不补写尚未读取到的正文细节。",
+      "whatHappened": "人民网在12/19发布了“直面世界经济增长之困 习近平主席开出中国良方”。基础模式目前只确认标题、来源和发布时间，不补写尚未读取到的正文细节。",
       "whyImportant": "宏观事件会通过利率、美元和风险偏好影响多类资产，单日涨跌只是结果，不是完整原因。",
       "relation": "它可能通过利率、汇率与风险偏好影响你的纳指和黄金仓位。基础模式只提示传导方向，不替你猜市场。",
       "actionLevel": "加入观察清单",
-      "actionDetail": "打开“高盛展望2027全球股市：看好欧洲和中国市…”原始来源，先核对正文中的主体、时间和实施范围；本周只记录一条可能影响客户或资产的传导链。"
+      "actionDetail": "打开“直面世界经济增长之困 习近平主席开出中国良方”原始来源，先核对正文中的主体、时间和实施范围；本周只记录一条可能影响客户或资产的传导链。"
     },
     {
       "id": "county_local-0-5Y6_5Z-f5r",
@@ -75,27 +75,27 @@
       "actionDetail": "先记住“县域消费带来发展新活力”这个信号；只有后续出现正式政策、连续数据或岗位要求变化时，再升级为行动项。"
     },
     {
-      "id": "a_share_trends-0-5bm05YaFOT",
+      "id": "a_share_trends-0-6Iqv5aSp5L",
       "categoryId": "a_share_trends",
       "category": "A股 / 资金 / 市场风潮",
       "priorityHint": "know",
       "domestic": true,
       "localGrounded": false,
-      "title": "年内90家企业终止A股IPO，央企也撤单",
-      "source": "新浪网",
-      "publishedAt": "2026-12-19T20:17:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUUZ0VjdobXM0SHZLb0pkNGNWcnlKYWxPcDE5RmEyd2JhYWJjMTFXWjRjbVlRdmR0eldWajR5UUtVazJTNTFDWHN6aUpUd003a1JBOW5wZXFHWFRyaHdFbXY0NEFTSXI1NTN0QzZ3eldEdThFMEVLQTdXTTJtM2lOUXpn?oc=5",
-      "snippet": "年内90家企业终止A股IPO，央企也撤单 新浪网",
+      "title": "芯天下港股IPO将发售约1380万股 拟募资不超过7.09亿港元",
+      "source": "观点网",
+      "publishedAt": "2026-12-20T23:43:23.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ndWhhRkZJRmktT1VrdmdDUGJSeUs2UkxXZWItZzlab0N4RzRzdHplemMzX0VpNUMxeS1jV0FHTW9RZFd3UW9XTFdtNzE4akYza2JUT0c1d3FSODZJSkRBYk13?oc=5",
+      "snippet": "芯天下港股IPO将发售约1380万股 拟募资不超过7.09亿港元 观点网",
       "feedProvider": "Google News RSS",
-      "candidateId": "a_share_trends-0-5bm05YaFOT",
+      "candidateId": "a_share_trends-0-6Iqv5aSp5L",
       "level": "know",
-      "eventKey": "年内90家企业终止a股ipo央企也撤单",
+      "eventKey": "芯天下港股ipo将发售约1380万股拟募资不超过709亿港元",
       "qualityScore": 76,
-      "whatHappened": "新浪网在12/20发布了“年内90家企业终止A股IPO，央企也撤单”。基础模式目前只确认标题、来源和发布时间，不补写尚未读取到的正文细节。",
+      "whatHappened": "观点网在12/21发布了“芯天下港股IPO将发售约1380万股 拟募资不超过7.09亿港元”。基础模式目前只确认标题、来源和发布时间，不补写尚未读取到的正文细节。",
       "whyImportant": "A股风潮能反映国内资金偏好，但热度只有得到政策、业绩或持续资金支持才可能延续。",
       "relation": "它能帮助你理解国内客户正在谈论什么市场叙事。面对客户时先核实资金和政策依据，不跟着热度下判断。",
       "actionLevel": "知道即可",
-      "actionDetail": "先记住“年内90家企业终止A股IPO，央企也撤单”这个信号；只有后续出现正式政策、连续数据或岗位要求变化时，再升级为行动项。"
+      "actionDetail": "先记住“芯天下港股IPO将发售约1380万股 拟募…”这个信号；只有后续出现正式政策、连续数据或岗位要求变化时，再升级为行动项。"
     },
     {
       "id": "global_market_narrative-0-5a2Y5YKo5b",
@@ -121,27 +121,27 @@
       "actionDetail": "先记住“存储巨头迎来超级财报周！SK海力士周二美股…”这个信号；只有后续出现正式政策、连续数据或岗位要求变化时，再升级为行动项。"
     },
     {
-      "id": "frontier-0-YWnliqDpgJ",
+      "id": "frontier-0-6KeG6aKR5p",
       "categoryId": "frontier",
       "category": "新行业 / 社会变化",
       "priorityHint": "expand",
       "domestic": false,
       "localGrounded": false,
-      "title": "AI加速重构工作方式｜世楷刘茜：空间即战略，激发企业增长新动能",
-      "source": "凤凰网财经",
-      "publishedAt": "2026-12-19T12:37:10.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1Yanptb1QtQTBuV2NPbnh1V3NtbkRPdklaVHQyenpZSlRrQ2xLdWJleVVXeWd5T2ZzNVcxVnJpYXRVY01CX3pTbHE5WkhyQXEw?oc=5",
-      "snippet": "AI加速重构工作方式｜世楷刘茜：空间即战略，激发企业增长新动能 凤凰网财经",
+      "title": "【视频】新能源汽车DCDC模块的工作原理和离线测试！",
+      "source": "汽车之家",
+      "publishedAt": "2026-12-20T12:33:34.000Z",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB4cHZVbl9lb0tSdXdwVUg1LS1iTkhMa2puR1B2aUx1aVlOa0IwLTE3WDlVaTVqNU9qM1NETi1sVzB3a3dhYnZvZnRrbjYzNVhzWEU0ZXVKT1haZXh3ellYbDdmbC0xR0JyY0ZN?oc=5",
+      "snippet": "【视频】新能源汽车DCDC模块的工作原理和离线测试！ 汽车之家",
       "feedProvider": "Google News RSS",
-      "candidateId": "frontier-0-YWnliqDpgJ",
+      "candidateId": "frontier-0-6KeG6aKR5p",
       "level": "expand",
-      "eventKey": "ai加速重构工作方式世楷刘茜空间即战略激发企业增长新动能",
+      "eventKey": "视频新能源汽车dcdc模块的工作原理和离线测试",
       "qualityScore": 76,
-      "whatHappened": "凤凰网财经在12/19发布了“AI加速重构工作方式｜世楷刘茜：空间即战略，激发企业增长新动能”。基础模式目前只确认标题、来源和发布时间，不补写尚未读取到的正文细节。",
+      "whatHappened": "汽车之家在12/20发布了“【视频】新能源汽车DCDC模块的工作原理和离线测试！”。基础模式目前只确认标题、来源和发布时间，不补写尚未读取到的正文细节。",
       "whyImportant": "新行业和工作方式往往先在少数平台出现，持续一段时间后才会传到更广泛的岗位。",
       "relation": "它暂时更适合作为未来 1–3 年的观察项，用来防止自己的信息边界只停留在县域环境。",
       "actionLevel": "知道即可",
-      "actionDetail": "把“AI加速重构工作方式｜世楷刘茜：空间即战略…”当作县域之外的观察样本，下周若仍有独立来源持续报道，再判断是否值得投入时间。"
+      "actionDetail": "把“【视频】新能源汽车DCDC模块的工作原理和…”当作县域之外的观察样本，下周若仍有独立来源持续报道，再判断是否值得投入时间。"
     }
   ],
   "outside": [
@@ -197,15 +197,15 @@
   "outsideUpdatedAt": "2026-09-04",
   "marketStories": [
     {
-      "candidateId": "macro_global-0-6auY55ub5b",
-      "market": "黄金 / 宏观",
-      "title": "高盛展望2027全球股市：看好欧洲和中国市场 美联储政策转向为最大推动力",
-      "whatHappened": "财联社在12/20发布了“高盛展望2027全球股市：看好欧洲和中国市场 美联储政策转向为最大推动力”。基础模式目前只确认标题、来源和发布时间，不补写尚未读取到的正文细节。",
+      "candidateId": "macro_global-0-55u06Z2i5L",
+      "market": "美股",
+      "title": "直面世界经济增长之困 习近平主席开出中国良方",
+      "whatHappened": "人民网在12/19发布了“直面世界经济增长之困 习近平主席开出中国良方”。基础模式目前只确认标题、来源和发布时间，不补写尚未读取到的正文细节。",
       "whyMarketCares": "宏观事件会通过利率、美元和风险偏好影响多类资产，单日涨跌只是结果，不是完整原因。",
-      "relation": "把它作为“高盛展望2027全球股市：看好欧洲和中…”的观察线索；未读完原文前，不据此临时改变定投或追涨。",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9OYXpoUW9takk0b3RtUVBMd1E0Z3o0cTRpT0hla3UyZVFYaHB5RDBaS29pVTRjUUFPLWt0RHZJdkZBUEowNHhkMA?oc=5",
-      "source": "财联社",
-      "publishedAt": "2026-12-19T16:27:47.000Z"
+      "relation": "把它作为“直面世界经济增长之困 习近平主席开出中…”的观察线索；未读完原文前，不据此临时改变定投或追涨。",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1nb0F5dXlSc2QwU1dSd2tWTGVIZ1g1Y2tCOHp4ZkhiWHNRX0xVNWs2dVg1Mktuc3pmQm05bFRyLXlrR1FNUmUtajdqOEV0aDR2OENlR293M3BwUlh2bUxGZjRQV3NPR1dFNVpqNV9SV0k0QQ?oc=5",
+      "source": "人民网",
+      "publishedAt": "2026-12-19T12:44:00.000Z"
     },
     {
       "candidateId": "markets-0-5Yqg5oGv6a",
@@ -216,18 +216,18 @@
       "relation": "把它作为“加息预期“打压”金价？专家：主权债务危…”的观察线索；未读完原文前，不据此临时改变定投或追涨。",
       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1XRWtYVmJFX1lJX3hyaDJDX0hySWRFaXVWemQ0dGRRT2g2TmRuZXhoY01hR1JuXzZFMk1mWnMzUV9OQkNsYUF0ZQ?oc=5",
       "source": "财联社",
-      "publishedAt": "2026-12-19T16:04:30.000Z"
+      "publishedAt": "2026-12-20T04:20:01.000Z"
     },
     {
-      "candidateId": "a_share_trends-0-5bm05YaFOT",
+      "candidateId": "a_share_trends-0-6Iqv5aSp5L",
       "market": "A股",
-      "title": "年内90家企业终止A股IPO，央企也撤单",
-      "whatHappened": "新浪网在12/20发布了“年内90家企业终止A股IPO，央企也撤单”。基础模式目前只确认标题、来源和发布时间，不补写尚未读取到的正文细节。",
+      "title": "芯天下港股IPO将发售约1380万股 拟募资不超过7.09亿港元",
+      "whatHappened": "观点网在12/21发布了“芯天下港股IPO将发售约1380万股 拟募资不超过7.09亿港元”。基础模式目前只确认标题、来源和发布时间，不补写尚未读取到的正文细节。",
       "whyMarketCares": "A股风潮能反映国内资金偏好，但热度只有得到政策、业绩或持续资金支持才可能延续。",
-      "relation": "把它作为“年内90家企业终止A股IPO，央企也撤单”的观察线索；未读完原文前，不据此临时改变定投或追涨。",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUUZ0VjdobXM0SHZLb0pkNGNWcnlKYWxPcDE5RmEyd2JhYWJjMTFXWjRjbVlRdmR0eldWajR5UUtVazJTNTFDWHN6aUpUd003a1JBOW5wZXFHWFRyaHdFbXY0NEFTSXI1NTN0QzZ3eldEdThFMEVLQTdXTTJtM2lOUXpn?oc=5",
-      "source": "新浪网",
-      "publishedAt": "2026-12-19T20:17:00.000Z"
+      "relation": "把它作为“芯天下港股IPO将发售约1380万股 …”的观察线索；未读完原文前，不据此临时改变定投或追涨。",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ndWhhRkZJRmktT1VrdmdDUGJSeUs2UkxXZWItZzlab0N4RzRzdHplemMzX0VpNUMxeS1jV0FHTW9RZFd3UW9XTFdtNzE4akYza2JUT0c1d3FSODZJSkRBYk13?oc=5",
+      "source": "观点网",
+      "publishedAt": "2026-12-20T23:43:23.000Z"
     },
     {
       "candidateId": "global_market_narrative-0-5a2Y5YKo5b",
@@ -244,7 +244,7 @@
   "cognitions": [],
   "market": {
     "status": "ok",
-    "asOf": "2026-12-20T01:02:55.000Z",
+    "asOf": "2026-12-21T01:07:55.000Z",
     "source": "Yahoo Finance + 中国工商银行公开行情（均可能延迟）",
     "items": [
       {
@@ -261,23 +261,23 @@
       {
         "key": "gold",
         "label": "COMEX 黄金",
-        "value": 3677.9,
+        "value": 3692.1,
         "unit": " 美元/盎司",
-        "dayChange": -1.52,
-        "weekChange": -1.76,
-        "monthChange": -0.21,
-        "asOf": "2026-12-18T05:00:00.000Z",
+        "dayChange": 0.39,
+        "weekChange": 0.07,
+        "monthChange": 5.03,
+        "asOf": "2026-12-21T01:07:51.000Z",
         "sourceUrl": "https://finance.yahoo.com/quote/GC%3DF"
       },
       {
         "key": "dollar",
         "label": "美元指数",
-        "value": 106.29,
+        "value": 106.26,
         "unit": "",
-        "dayChange": 0.23,
-        "weekChange": 0.74,
-        "monthChange": 2.3,
-        "asOf": "2026-12-18T05:00:00.000Z",
+        "dayChange": -0.03,
+        "weekChange": 0.32,
+        "monthChange": 2.36,
+        "asOf": "2026-12-21T01:07:55.000Z",
         "sourceUrl": "https://finance.yahoo.com/quote/DX-Y.NYB"
       },
       {
@@ -294,18 +294,17 @@
       {
         "key": "icbcGold1000g",
         "label": "工行 Au99.99（1000g 交割规格参考）",
-        "value": 792,
+        "value": null,
         "unit": " 元/克",
-        "dayChange": -0.1,
+        "dayChange": null,
         "weekChange": null,
         "monthChange": null,
-        "asOf": "2026-12-20T01:02:55.000Z",
+        "asOf": "",
         "sourceUrl": "https://mybank.icbc.com.cn/icbc/newperbank/perbank3/gold/realgold_query_out.jsp",
-        "source": "中国工商银行公开贵金属行情",
-        "retrievedVia": "Jina Reader 只读转码（原始页面为工商银行）"
+        "source": "中国工商银行公开贵金属行情"
       }
     ],
-    "generatedAt": "2026-12-20T01:02:59.196Z",
+    "generatedAt": "2026-12-21T01:18:00.098Z",
     "note": "Nasdaq 100、COMEX 黄金、美元指数和美国 10 年期收益率已核验；工行 Au99.99 作为独立参考，取不到时会单独显示暂不可用。"
   },
   "investment": {
@@ -316,7 +315,7 @@
     "cancelIf": "若 20 日波动明显扩大、重大政策改变长期逻辑，或出现尚未理解的风险，暂停额外动作并重新核验。",
     "drivers": [
       "Nasdaq 100：1日 +1.53%、5日 +5.75%、20日 +4.94%",
-      "黄金：1日 -1.52%、5日 -1.76%、20日 -0.21%",
+      "黄金：1日 +0.39%、5日 +0.07%、20日 +5.03%",
       "美国10年期收益率：5日 +1.97%"
     ],
     "assetSignals": {
@@ -332,12 +331,12 @@
     "environment": {
       "usStocks": "🟡 风险偏好尚可",
       "aShares": "⚪ 看政策与资金信号",
-      "gold": "🟡 短期有所降温",
+      "gold": "🟡 避险需求偏强",
       "summary": "行情已更新；基础模式不猜新闻因果，今天维持既定节奏。"
     }
   },
   "oneThing": {
-    "task": "用 20 分钟打开“关于印发基层卫生健康发展“十五五”规划的通知”原文，写下一条它影响客户、职业或资产的传导链。",
+    "task": "用 20 分钟打开“中国明年将实施更加积极有效的财政政策”原文，写下一条它影响客户、职业或资产的传导链。",
     "minutes": 20
   },
   "pipeline": {
