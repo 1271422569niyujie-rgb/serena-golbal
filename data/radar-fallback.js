@@ -1,55 +1,55 @@
 window.__NINI_RADAR_FALLBACK__ = {
   "version": "3.3",
   "status": "ok",
-  "generatedAt": "2027-01-01T02:46:44.607Z",
-  "effectiveDate": "2027-01-01",
+  "generatedAt": "2027-01-02T02:43:06.032Z",
+  "effectiveDate": "2027-01-02",
   "timezone": "Asia/Shanghai",
   "news": [
     {
-      "id": "domestic_policy-0-5Zu-6Kej5r",
+      "id": "domestic_policy-0-5YWo5Zu95L",
       "categoryId": "domestic_policy",
       "category": "国内政策 / 十五五",
       "priorityHint": "must",
       "domestic": true,
       "localGrounded": true,
-      "title": "图解：江门市海洋经济发展“十五五”规划",
-      "source": "江门市人民政府",
-      "publishedAt": "2026-12-31T08:17:55.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9DVzZaR0lJOFFJOTdZUjZVQzV3VkQxWDlieUtzTklCVjZyZUVhTmVpZV9laV9Uc1FRTkhsc0RwVjItVEdtUWlSeVdURG5NalZfbWJ0emY1OExtTmpZTW1Yc1BPYnlqOVFLTENueHNOOHluU3dLTVRaSm5n?oc=5",
-      "snippet": "图解：江门市海洋经济发展“十五五”规划 江门市人民政府",
+      "title": "全国人民代表大会常务委员会关于修改《中华人民共和国中国人民银行法》的决定",
+      "source": "人民日报",
+      "publishedAt": "2027-01-02T00:04:27.000Z",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE85aGtTdUNtdnpPNmRZS2lrTHlQcTJCaDFibDhER0t1OGRIbGotSW1KSDNMY1pvVHhPOWNnclhzY0tWS2FBcExBLUg1dThXVlA5dzNuQ2ZYejdqc2k1bjYzN2xpYnczXzVURHBnNlplSi13WWNqaFM4RTR2Y01XUjQ?oc=5",
+      "snippet": "全国人民代表大会常务委员会关于修改《中华人民共和国中国人民银行法》的决定 人民日报",
       "feedProvider": "Google News RSS",
-      "candidateId": "domestic_policy-0-5Zu-6Kej5r",
+      "candidateId": "domestic_policy-0-5YWo5Zu95L",
       "level": "must",
-      "eventKey": "图解江门市海洋经济发展十五五规划",
+      "eventKey": "全国人民代表大会常务委员会关于修改中华人民共和国中国人民银行法的决定",
       "qualityScore": 76,
-      "whatHappened": "江门市人民政府在12/31发布了“图解：江门市海洋经济发展“十五五”规划”。基础模式目前只确认标题、来源和发布时间，不补写尚未读取到的正文细节。",
+      "whatHappened": "人民日报在1/2发布了“全国人民代表大会常务委员会关于修改《中华人民共和国中国人民银行法》的决定”。基础模式目前只确认标题、来源和发布时间，不补写尚未读取到的正文细节。",
       "whyImportant": "政策真正重要的部分是执行口径，以及它会怎样改变居民、企业和金融机构的选择。",
-      "relation": "它可能通过政策执行、客户预期或银行业务要求传到县域网点。你暂时不用背结论，先看“图解：江门市海洋经济发展“十五五”规划”后续有没有具体实施口径。",
+      "relation": "它可能通过政策执行、客户预期或银行业务要求传到县域网点。你暂时不用背结论，先看“全国人民代表大会常务委员会关于修改《中华人民共和国中国人民…”后续有没有具体实施口径。",
       "actionLevel": "加入观察清单",
-      "actionDetail": "打开“图解：江门市海洋经济发展“十五五”规划”原始来源，先核对正文中的主体、时间和实施范围；本周只记录一条可能影响客户或资产的传导链。"
+      "actionDetail": "打开“全国人民代表大会常务委员会关于修改《中华人…”原始来源，先核对正文中的主体、时间和实施范围；本周只记录一条可能影响客户或资产的传导链。"
     },
     {
-      "id": "macro_global-0-5riF5pmo6Z",
+      "id": "macro_global-0-5rOV5Zu95o",
       "categoryId": "macro_global",
       "category": "重大事件 / 宏观政策",
       "priorityHint": "must",
       "domestic": false,
       "localGrounded": false,
-      "title": "清晨集体跳水！美联储加息大消息！",
-      "source": "东方财富",
-      "publishedAt": "2027-01-01T00:11:15.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9VbXIyR2M2bEV1MVFzazUxZXpJam1OOXItUkdfRDZtNWY1RmN2bXhza250UERlbkc4S0I3RWtwaTBESUJIcy1DYWNSWElUMzhiWmtvMHQ0dHpFamU5WHhlQw?oc=5",
-      "snippet": "清晨集体跳水！美联储加息大消息！ 东方财富",
+      "title": "法国报纸摘要 - 习近平2026年的年终讲话，法媒从地缘政治与宏观经济的视角解读... ...",
+      "source": "RFI",
+      "publishedAt": "2027-01-01T10:25:32.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiigRBVV95cUxOdElGVnNzbEs3M3FVZVppZ0MzMkpPMUxLekh2SE4wbUNQTFhfS2JXRHNFanJPQkZkWm4zTzd5WnM2a3BfTXRvazVpX01wZTV3Vk1vT3A5dmZnNEpnVXZJbVNFTkVoUzk5d3JOVWxmTFR0dXJHRUUzREtzWUc1aFZZZFBzSHdtMkZiNDhCN2k2MUQyYk1mNFRrMFA0VzdacXB4Z1pJQXRTRFZrbXBva3BEWnZvMjBnemxRM1lrSkoyRmhZYzkzQlUwR05WZjA0c3VDdllHV0VLTHA3dEVPTDROWTc1S3lrQ0xoMm1ZMVVyS3lBeUNnYkhzX05uT2FwNVQ2cmxNbTY4YnEydzJ0VmQtZVJUemoyYmNfWk5mdTgyTHRJRVEtcnJMakhkLW9DWmd2NmZrWHAwZ1ZVaWNzTkFaS3FIQnhKZjFiMkF6SUU4eWtuYUpPSGxBaV9qbFNGR0d2MmVjM3ZyTk9XamZfeWM3QnBiQWFQLUxqSi1rT1c0Z09BSF9fZXZWZFYtcGlQSmR2YlJuZnRHUDE2WklLVTVtbHBEaU1PaHBhc1FoWDhwSXl5V2ZwcG5XNXMtTGZXaUZKTGFaWVRWQzdsTHJIN1pjUUdIYmVFLTBrb1JIRjViOWtud1pMNlZqNUNNbHl0S3NXZk9Xc0M0U1h6SUJaMkFabWZJbTc3UnJzNkE?oc=5",
+      "snippet": "法国报纸摘要 - 习近平2026年的年终讲话，法媒从地缘政治与宏观经济的视角解读... ... RFI",
       "feedProvider": "Google News RSS",
-      "candidateId": "macro_global-0-5riF5pmo6Z",
+      "candidateId": "macro_global-0-5rOV5Zu95o",
       "level": "must",
-      "eventKey": "清晨集体跳水美联储加息大消息",
+      "eventKey": "法国报纸摘要",
       "qualityScore": 76,
-      "whatHappened": "东方财富在1/1发布了“清晨集体跳水！美联储加息大消息！”。基础模式目前只确认标题、来源和发布时间，不补写尚未读取到的正文细节。",
+      "whatHappened": "RFI在1/1发布了“法国报纸摘要 - 习近平2026年的年终讲话，法媒从地缘政治与宏观经济的视角解读... ...”。基础模式目前只确认标题、来源和发布时间，不补写尚未读取到的正文细节。",
       "whyImportant": "宏观事件会通过利率、美元和风险偏好影响多类资产，单日涨跌只是结果，不是完整原因。",
       "relation": "它可能通过利率、汇率与风险偏好影响你的纳指和黄金仓位。基础模式只提示传导方向，不替你猜市场。",
       "actionLevel": "加入观察清单",
-      "actionDetail": "打开“清晨集体跳水！美联储加息大消息！”原始来源，先核对正文中的主体、时间和实施范围；本周只记录一条可能影响客户或资产的传导链。"
+      "actionDetail": "打开“法国报纸摘要 - 习近平2026年的年终讲…”原始来源，先核对正文中的主体、时间和实施范围；本周只记录一条可能影响客户或资产的传导链。"
     },
     {
       "id": "county_local-0-5a6e5pa95Y",
@@ -75,27 +75,27 @@ window.__NINI_RADAR_FALLBACK__ = {
       "actionDetail": "先记住“实施“县域产业-就业”协同行动”这个信号；只有后续出现正式政策、连续数据或岗位要求变化时，再升级为行动项。"
     },
     {
-      "id": "a_share_trends-0-5riv6IKhaX",
+      "id": "a_share_trends-0-MjAyNuW5tO",
       "categoryId": "a_share_trends",
       "category": "A股 / 资金 / 市场风潮",
       "priorityHint": "know",
       "domestic": true,
       "localGrounded": false,
-      "title": "港股IPO早播报：泛半导体软件商哥瑞利开启招股",
-      "source": "东方财富",
-      "publishedAt": "2026-12-31T08:21:33.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8tREgyaW9LWWRyZkc3RWhIOFFCd1ByMXJqSmdtQVBsN3lwZTM1eTdTTEwtS3YwY1liUnNNWGlWTVJ4TEp5aXV1d2x0b18zUGVxU2dpQ3QtT3M5U0pFR2VYN0dDTmxJdw?oc=5",
-      "snippet": "港股IPO早播报：泛半导体软件商哥瑞利开启招股 东方财富",
+      "title": "2026年港股IPO募资超4100亿港元：31只新股首日翻倍，年末超七成破发",
+      "source": "21财经",
+      "publishedAt": "2027-01-01T12:23:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPT1h4a2t4LWhQOXdXaW4wUVRXb3ZKVGs5dlRQb1FLVnZrbHg2RW9TakYyTWFMQnlsbVkzVWhBWGdTSHhMNVhxdGg4ZThzVlpscmNoZWNpVi1sMEJXY2JhQkpLZjhDMF9ob0FhYlkyVXRKQ3BSYnpoMU5oZTRVSTgxWFlPOVVqeHU1WlVkQg?oc=5",
+      "snippet": "2026年港股IPO募资超4100亿港元：31只新股首日翻倍，年末超七成破发 21财经",
       "feedProvider": "Google News RSS",
-      "candidateId": "a_share_trends-0-5riv6IKhaX",
+      "candidateId": "a_share_trends-0-MjAyNuW5tO",
       "level": "know",
-      "eventKey": "港股ipo早播报泛半导体软件商哥瑞利开启招股",
+      "eventKey": "2026年港股ipo募资超4100亿港元31只新股首日翻倍年末超七成破发",
       "qualityScore": 76,
-      "whatHappened": "东方财富在12/31发布了“港股IPO早播报：泛半导体软件商哥瑞利开启招股”。基础模式目前只确认标题、来源和发布时间，不补写尚未读取到的正文细节。",
+      "whatHappened": "21财经在1/1发布了“2026年港股IPO募资超4100亿港元：31只新股首日翻倍，年末超七成破发”。基础模式目前只确认标题、来源和发布时间，不补写尚未读取到的正文细节。",
       "whyImportant": "A股风潮能反映国内资金偏好，但热度只有得到政策、业绩或持续资金支持才可能延续。",
       "relation": "它能帮助你理解国内客户正在谈论什么市场叙事。面对客户时先核实资金和政策依据，不跟着热度下判断。",
       "actionLevel": "知道即可",
-      "actionDetail": "先记住“港股IPO早播报：泛半导体软件商哥瑞利开启…”这个信号；只有后续出现正式政策、连续数据或岗位要求变化时，再升级为行动项。"
+      "actionDetail": "先记住“2026年港股IPO募资超4100亿港元：…”这个信号；只有后续出现正式政策、连续数据或岗位要求变化时，再升级为行动项。"
     },
     {
       "id": "global_market_narrative-0-MjAyN-W5tD",
@@ -121,27 +121,27 @@ window.__NINI_RADAR_FALLBACK__ = {
       "actionDetail": "先记住“2027年1月美股日历：CES、Q4财报季…”这个信号；只有后续出现正式政策、连续数据或岗位要求变化时，再升级为行动项。"
     },
     {
-      "id": "frontier-0-bDPoh6rliq",
+      "id": "frontier-0-5oOg5LyB57",
       "categoryId": "frontier",
       "category": "新行业 / 社会变化",
       "priorityHint": "expand",
       "domestic": false,
       "localGrounded": false,
-      "title": "L3自动驾驶工作原理和过程，五分钟看懂",
-      "source": "新浪网",
-      "publishedAt": "2026-12-31T18:03:56.000Z",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1YR3JQNzlsYmt0YjFuZFUxS2pmSnR3MGtVUnRRR0xmdzRKV3hkSXpTRDJYNDM1bG9Ga0pkZXRjVnoxUmhlU3hTNWxlM2Q3UjhHOWdWcFR4ZDFXQXdaZFpRa1puTnhHMnlZUEtJeWdPVHNXcnc?oc=5",
-      "snippet": "L3自动驾驶工作原理和过程，五分钟看懂 新浪网",
+      "title": "惠企纾困再添新工具 成都市中小企业应急周转机制落地",
+      "source": "川观新闻",
+      "publishedAt": "2026-12-31T10:11:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9PU1JvMjJMbGJDN1NCR0dDM3ExTGk4cG5BTGhSVW5yNDltMi04dndzLUhWeHZ1Z3NkVXhyNzBVTjZHVUJUU2FTQXQ4UHNLUQ?oc=5",
+      "snippet": "惠企纾困再添新工具 成都市中小企业应急周转机制落地 川观新闻",
       "feedProvider": "Google News RSS",
-      "candidateId": "frontier-0-bDPoh6rliq",
+      "candidateId": "frontier-0-5oOg5LyB57",
       "level": "expand",
-      "eventKey": "l3自动驾驶工作原理和过程五分钟看懂",
+      "eventKey": "惠企纾困再添新工具成都市中小企业应急周转机制落地",
       "qualityScore": 76,
-      "whatHappened": "新浪网在1/1发布了“L3自动驾驶工作原理和过程，五分钟看懂”。基础模式目前只确认标题、来源和发布时间，不补写尚未读取到的正文细节。",
+      "whatHappened": "川观新闻在12/31发布了“惠企纾困再添新工具 成都市中小企业应急周转机制落地”。基础模式目前只确认标题、来源和发布时间，不补写尚未读取到的正文细节。",
       "whyImportant": "新行业和工作方式往往先在少数平台出现，持续一段时间后才会传到更广泛的岗位。",
       "relation": "它暂时更适合作为未来 1–3 年的观察项，用来防止自己的信息边界只停留在县域环境。",
       "actionLevel": "知道即可",
-      "actionDetail": "把“L3自动驾驶工作原理和过程，五分钟看懂”当作县域之外的观察样本，下周若仍有独立来源持续报道，再判断是否值得投入时间。"
+      "actionDetail": "把“惠企纾困再添新工具 成都市中小企业应急周转…”当作县域之外的观察样本，下周若仍有独立来源持续报道，再判断是否值得投入时间。"
     }
   ],
   "outside": [
@@ -197,37 +197,37 @@ window.__NINI_RADAR_FALLBACK__ = {
   "outsideUpdatedAt": "2026-09-04",
   "marketStories": [
     {
-      "candidateId": "macro_global-0-5riF5pmo6Z",
-      "market": "黄金 / 宏观",
-      "title": "清晨集体跳水！美联储加息大消息！",
-      "whatHappened": "东方财富在1/1发布了“清晨集体跳水！美联储加息大消息！”。基础模式目前只确认标题、来源和发布时间，不补写尚未读取到的正文细节。",
+      "candidateId": "macro_global-0-5rOV5Zu95o",
+      "market": "美股",
+      "title": "法国报纸摘要 - 习近平2026年的年终讲话，法媒从地缘政治与宏观经济的视角解读... ...",
+      "whatHappened": "RFI在1/1发布了“法国报纸摘要 - 习近平2026年的年终讲话，法媒从地缘政治与宏观经济的视角解读... ...”。基础模式目前只确认标题、来源和发布时间，不补写尚未读取到的正文细节。",
       "whyMarketCares": "宏观事件会通过利率、美元和风险偏好影响多类资产，单日涨跌只是结果，不是完整原因。",
-      "relation": "把它作为“清晨集体跳水！美联储加息大消息！”的观察线索；未读完原文前，不据此临时改变定投或追涨。",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9VbXIyR2M2bEV1MVFzazUxZXpJam1OOXItUkdfRDZtNWY1RmN2bXhza250UERlbkc4S0I3RWtwaTBESUJIcy1DYWNSWElUMzhiWmtvMHQ0dHpFamU5WHhlQw?oc=5",
-      "source": "东方财富",
-      "publishedAt": "2027-01-01T00:11:15.000Z"
+      "relation": "把它作为“法国报纸摘要 - 习近平2026年的年…”的观察线索；未读完原文前，不据此临时改变定投或追涨。",
+      "url": "https://news.google.com/rss/articles/CBMiigRBVV95cUxOdElGVnNzbEs3M3FVZVppZ0MzMkpPMUxLekh2SE4wbUNQTFhfS2JXRHNFanJPQkZkWm4zTzd5WnM2a3BfTXRvazVpX01wZTV3Vk1vT3A5dmZnNEpnVXZJbVNFTkVoUzk5d3JOVWxmTFR0dXJHRUUzREtzWUc1aFZZZFBzSHdtMkZiNDhCN2k2MUQyYk1mNFRrMFA0VzdacXB4Z1pJQXRTRFZrbXBva3BEWnZvMjBnemxRM1lrSkoyRmhZYzkzQlUwR05WZjA0c3VDdllHV0VLTHA3dEVPTDROWTc1S3lrQ0xoMm1ZMVVyS3lBeUNnYkhzX05uT2FwNVQ2cmxNbTY4YnEydzJ0VmQtZVJUemoyYmNfWk5mdTgyTHRJRVEtcnJMakhkLW9DWmd2NmZrWHAwZ1ZVaWNzTkFaS3FIQnhKZjFiMkF6SUU4eWtuYUpPSGxBaV9qbFNGR0d2MmVjM3ZyTk9XamZfeWM3QnBiQWFQLUxqSi1rT1c0Z09BSF9fZXZWZFYtcGlQSmR2YlJuZnRHUDE2WklLVTVtbHBEaU1PaHBhc1FoWDhwSXl5V2ZwcG5XNXMtTGZXaUZKTGFaWVRWQzdsTHJIN1pjUUdIYmVFLTBrb1JIRjViOWtud1pMNlZqNUNNbHl0S3NXZk9Xc0M0U1h6SUJaMkFabWZJbTc3UnJzNkE?oc=5",
+      "source": "RFI",
+      "publishedAt": "2027-01-01T10:25:32.000Z"
     },
     {
-      "candidateId": "markets-0-576O5YWD5o",
-      "market": "黄金 / 宏观",
-      "title": "美元指数上涨0.41%",
-      "whatHappened": "证券之星在1/1发布了“美元指数上涨0.41%”。基础模式目前只确认标题、来源和发布时间，不补写尚未读取到的正文细节。",
-      "whyMarketCares": "市场关注它，是因为它可能改变增长、利率或风险溢价预期，需要结合多周期数据确认。",
-      "relation": "把它作为“美元指数上涨0.41%”的观察线索；未读完原文前，不据此临时改变定投或追涨。",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5adWVpQTlFc01QVHJPRVdLbjRucTd3NWlWRjZud0pXS0dFMnl1Z2lUUlpQVDZJYk5GQWpHWEExTXRGV1ZkRGpnYTlXNGN2T2hfTV92MEpWV1U0em9ZazgwVXFR?oc=5",
-      "source": "证券之星",
-      "publishedAt": "2026-12-31T23:37:09.000Z"
-    },
-    {
-      "candidateId": "a_share_trends-0-5riv6IKhaX",
+      "candidateId": "markets-0-MjAyN-W5tO",
       "market": "A股",
-      "title": "港股IPO早播报：泛半导体软件商哥瑞利开启招股",
-      "whatHappened": "东方财富在12/31发布了“港股IPO早播报：泛半导体软件商哥瑞利开启招股”。基础模式目前只确认标题、来源和发布时间，不补写尚未读取到的正文细节。",
+      "title": "2027年全球资产大比拼：A股、美股、黄金，谁会是真正的赢家？_短线策略",
+      "whatHappened": "证券之星在1/2发布了“2027年全球资产大比拼：A股、美股、黄金，谁会是真正的赢家？_短线策略”。基础模式目前只确认标题、来源和发布时间，不补写尚未读取到的正文细节。",
+      "whyMarketCares": "市场关注它，是因为它可能改变增长、利率或风险溢价预期，需要结合多周期数据确认。",
+      "relation": "把它作为“2027年全球资产大比拼：A股、美股、…”的观察线索；未读完原文前，不据此临时改变定投或追涨。",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBTMHZ1S01LWnFtMlRBVlNkRnQ0ZmFoS1B1Mi1DQmtUVHZUcTBMbFJGb0QxWS1ZWUtmVTNQazVKYnJITmtUajJjak8wX3pjQktmYXJKZnI4ZUFiR3ZRSkxsRG5R?oc=5",
+      "source": "证券之星",
+      "publishedAt": "2027-01-02T00:32:36.000Z"
+    },
+    {
+      "candidateId": "a_share_trends-0-MjAyNuW5tO",
+      "market": "A股",
+      "title": "2026年港股IPO募资超4100亿港元：31只新股首日翻倍，年末超七成破发",
+      "whatHappened": "21财经在1/1发布了“2026年港股IPO募资超4100亿港元：31只新股首日翻倍，年末超七成破发”。基础模式目前只确认标题、来源和发布时间，不补写尚未读取到的正文细节。",
       "whyMarketCares": "A股风潮能反映国内资金偏好，但热度只有得到政策、业绩或持续资金支持才可能延续。",
-      "relation": "把它作为“港股IPO早播报：泛半导体软件商哥瑞利…”的观察线索；未读完原文前，不据此临时改变定投或追涨。",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8tREgyaW9LWWRyZkc3RWhIOFFCd1ByMXJqSmdtQVBsN3lwZTM1eTdTTEwtS3YwY1liUnNNWGlWTVJ4TEp5aXV1d2x0b18zUGVxU2dpQ3QtT3M5U0pFR2VYN0dDTmxJdw?oc=5",
-      "source": "东方财富",
-      "publishedAt": "2026-12-31T08:21:33.000Z"
+      "relation": "把它作为“2026年港股IPO募资超4100亿港…”的观察线索；未读完原文前，不据此临时改变定投或追涨。",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPT1h4a2t4LWhQOXdXaW4wUVRXb3ZKVGs5dlRQb1FLVnZrbHg2RW9TakYyTWFMQnlsbVkzVWhBWGdTSHhMNVhxdGg4ZThzVlpscmNoZWNpVi1sMEJXY2JhQkpLZjhDMF9ob0FhYlkyVXRKQ3BSYnpoMU5oZTRVSTgxWFlPOVVqeHU1WlVkQg?oc=5",
+      "source": "21财经",
+      "publishedAt": "2027-01-01T12:23:00.000Z"
     },
     {
       "candidateId": "global_market_narrative-0-MjAyN-W5tD",
@@ -244,7 +244,7 @@ window.__NINI_RADAR_FALLBACK__ = {
   "cognitions": [],
   "market": {
     "status": "ok",
-    "asOf": "2027-01-01T02:46:43.000Z",
+    "asOf": "2026-12-31T14:30:00.000Z",
     "source": "Yahoo Finance + 中国工商银行公开行情（均可能延迟）",
     "items": [
       {
@@ -261,22 +261,22 @@ window.__NINI_RADAR_FALLBACK__ = {
       {
         "key": "gold",
         "label": "COMEX 黄金",
-        "value": 3588.9,
+        "value": 3596.7,
         "unit": " 美元/盎司",
-        "dayChange": 1.56,
-        "weekChange": -0.82,
-        "monthChange": -2.46,
+        "dayChange": 1.79,
+        "weekChange": -0.61,
+        "monthChange": -2.25,
         "asOf": "2026-12-31T05:00:00.000Z",
         "sourceUrl": "https://finance.yahoo.com/quote/GC%3DF"
       },
       {
         "key": "dollar",
         "label": "美元指数",
-        "value": 107.45,
+        "value": 107.44,
         "unit": "",
-        "dayChange": 0.42,
+        "dayChange": 0.41,
         "weekChange": 1.01,
-        "monthChange": 2.49,
+        "monthChange": 2.48,
         "asOf": "2026-12-31T05:00:00.000Z",
         "sourceUrl": "https://finance.yahoo.com/quote/DX-Y.NYB"
       },
@@ -294,18 +294,17 @@ window.__NINI_RADAR_FALLBACK__ = {
       {
         "key": "icbcGold1000g",
         "label": "工行 Au99.99（1000g 交割规格参考）",
-        "value": 768.3,
+        "value": null,
         "unit": " 元/克",
-        "dayChange": 0.36,
+        "dayChange": null,
         "weekChange": null,
         "monthChange": null,
-        "asOf": "2027-01-01T02:46:43.000Z",
+        "asOf": "",
         "sourceUrl": "https://mybank.icbc.com.cn/icbc/newperbank/perbank3/gold/realgold_query_out.jsp",
-        "source": "中国工商银行公开贵金属行情",
-        "retrievedVia": "Jina Reader 只读转码（原始页面为工商银行）"
+        "source": "中国工商银行公开贵金属行情"
       }
     ],
-    "generatedAt": "2027-01-01T02:46:44.607Z",
+    "generatedAt": "2027-01-02T02:43:06.032Z",
     "note": "Nasdaq 100、COMEX 黄金、美元指数和美国 10 年期收益率已核验；工行 Au99.99 作为独立参考，取不到时会单独显示暂不可用。"
   },
   "investment": {
@@ -316,7 +315,7 @@ window.__NINI_RADAR_FALLBACK__ = {
     "cancelIf": "若 20 日波动明显扩大、重大政策改变长期逻辑，或出现尚未理解的风险，暂停额外动作并重新核验。",
     "drivers": [
       "Nasdaq 100：1日 -1.06%、5日 -2.16%、20日 -0.38%",
-      "黄金：1日 +1.56%、5日 -0.82%、20日 -2.46%",
+      "黄金：1日 +1.79%、5日 -0.61%、20日 -2.25%",
       "美国10年期收益率：5日 +3.42%"
     ],
     "assetSignals": {
@@ -337,7 +336,7 @@ window.__NINI_RADAR_FALLBACK__ = {
     }
   },
   "oneThing": {
-    "task": "用 20 分钟打开“图解：江门市海洋经济发展“十五五”规划”原文，写下一条它影响客户、职业或资产的传导链。",
+    "task": "用 20 分钟打开“全国人民代表大会常务委员会关于修改《中华人民共…”原文，写下一条它影响客户、职业或资产的传导链。",
     "minutes": 20
   },
   "pipeline": {
